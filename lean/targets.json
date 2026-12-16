@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-233101-400E-AlephOneGraphsHaveInfinitelyConnectedCountableSubgraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "60fcd4e2d675d148d7685452a454b5fe6807d4e6bea4328b10a80bb8461a29dc",
+      "source": {
+        "revision": "27ee6405937550347802c61b9190460964bb2ddc",
+        "path": "README.md",
+        "sha256": "8308c57f9675d53ae5843fd60755313f6ba21a1b4d634aec7058d0cb2b36fc39",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Erdős Problems 1068, opening question and its citation to item 7.90 of Some of Paul’s favorite problems",
+        "prior_credit": "Erdős and Hajnal posed the parent problem. Bowler and Pitz describe the countably infinite subgraph question as a variant of that problem and formulate it for all uncountably chromatic graphs. Soukup’s construction and Bowler and Pitz’s later construction address the existence of uncountable infinitely connected subgraphs. The first proposer and date of the exact aleph-one variant remain unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every simple graph $G$ whose chromatic number is exactly $\\aleph_1$ contain a countably infinite subgraph with infinite vertex connectivity? For each pair of distinct vertices $x$ and $y$ of the subgraph, there must be infinitely many distinct paths in the subgraph from $x$ to $y$ with pairwise disjoint sets of internal vertices.",
+          "title": "The Erdős–Hajnal variant on infinite vertex connectivity in graphs of chromatic number aleph one",
+          "value": "This question asks whether needing the first uncountable number of colors forces a countably infinite subgraph with infinitely many independent routes between every pair of distinct vertices."
+        },
+        "zh": {
+          "statement": "每个色数恰为 $\\aleph_1$ 的简单图 $G$，是否都含有一个可数无限且无限点连通的子图？也就是说，对该子图中任意两个不同的顶点 $x$ 和 $y$，子图内从 $x$ 到 $y$ 有无穷多条不同的路径，这些路径的内部顶点集两两不相交。",
+          "title": "阿列夫一色数图中可数无限子图的无限点连通性（Erdős–Hajnal 问题变体）",
+          "value": "这一问题检验色数恰为第一个不可数基数时，能否在可数无限个顶点上找到一个子图，使其中每对不同顶点都由无穷多条内部顶点互不相交的路径连接。"
+        }
+      }
+    }
+  }
 }
